@@ -1,0 +1,22 @@
+# Python Dependencies for GUI Testing Assignment
+
+# Core GUI framework
+# tkinter - On macOS with Homebrew: brew install python-tk@3.12
+# tkinter - Usually included with Python on Windows/Linux
+
+# Image handling for GUI elements
+Pillow>=10.0.0
+
+# GUI automation and screenshot capability (optional)
+pyautogui>=0.9.54
+
+# macOS-specific dependencies for pyautogui
+pyobjc-core>=9.0; platform_system=="Darwin"
+pyobjc-framework-Quartz>=9.0; platform_system=="Darwin"
+
+# Linux-specific dependencies for pyautogui
+python-xlib>=0.33; platform_system=="Linux"
+
+# For better test reporting (optional)
+pytest>=7.4.0
+pytest-html>=3.2.0
